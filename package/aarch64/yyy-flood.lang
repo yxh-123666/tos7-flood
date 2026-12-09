@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Flood"
+auth = "yyy"
+descript = "Flood 是一款现代化的下载客户端网页界面。它可以连接 rTorrent、qBittorrent 或 Transmission（对 Deluge 的支持为实验性），在浏览器里添加、排序、筛选和监控下载任务，界面简洁，支持手机访问。"
+release_note = "1. 首次发布。"
+important = "Flood 只是界面，本身不下载，需要已经运行的下载客户端（rTorrent、qBittorrent 或 Transmission）。首次打开时创建账号，并填写该客户端的连接信息。本应用为社区打包，与 Flood 官方无关；Flood 是开源软件，遵循 GPL-3.0 许可证。"
+
+[zh-hk]
+name = "Flood"
+auth = "yyy"
+descript = "Flood 是一款現代化的下載用戶端網頁介面。它可以連接 rTorrent、qBittorrent 或 Transmission（對 Deluge 的支援為實驗性），在瀏覽器裡新增、排序、篩選和監控下載任務，介面簡潔，支援手機存取。"
+release_note = "1. 首次發佈。"
+important = "Flood 只是介面，本身不下載，需要已經執行的下載用戶端（rTorrent、qBittorrent 或 Transmission）。首次開啟時建立帳號，並填寫該用戶端的連線資訊。本應用為社群打包，與 Flood 官方無關；Flood 是開源軟件，遵循 GPL-3.0 授權條款。"
+
+[en-us]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[ko-kr]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[ja-jp]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[de-de]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[fr-fr]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[it-it]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[es-es]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[hu-hu]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[pl-pl]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[tr-tr]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[ru-ru]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[pt-pt]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[cs-cz]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[da-dk]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[nl-nl]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[nb-no]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[sv-se]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[el-gr]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[ro-ro]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[th-th]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[vi-vn]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[id-id]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[ar-sa]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
+
+[he-il]
+name = "Flood"
+auth = "yyy"
+descript = "Flood is a modern web interface for torrent clients. It connects to rTorrent, qBittorrent or Transmission (Deluge support is experimental) and lets you add, sort, filter and monitor transfers from any browser, with a clean and responsive layout."
+release_note = "1. Initial release."
+important = "Flood is only the interface: a download client (rTorrent, qBittorrent or Transmission) must already be running. On first open, create your account and enter the connection details of that client. Community package, not affiliated with the Flood project. Flood is open-source software under the GPL-3.0 license."
